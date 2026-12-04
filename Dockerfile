@@ -1,4 +1,4 @@
-FROM timberio/vector:0.53.0-debian@sha256:a3c2790c83180f89569981173d34a9680c05dc0da114fbe2a55235a099acfa13 as logshipper
+FROM timberio/vector:0.63.0-debian@sha256:66a72f7c2ba5e0a8a188cf8d5ea50eb7f9802b24150190fed33e577eb60bba54 as logshipper
 
 # ca-certificates is listed to pull security fixes newer than the base image.
 RUN apt update \
