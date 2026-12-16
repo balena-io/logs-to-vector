@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update alpine:3.25 Docker digest to deacde4
+      hash: 0cc414b924aa36ef175460ea7b6b30b842dfe1c4
+      body: |
+        Update alpine
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 1.10.58
+  title: ""
+  date: 2026-12-16T06:06:21.750Z
+- commits:
     - subject: Update alpine:3.25 Docker digest to 5cae533
       hash: ec0e5a334e0c35d6b19d54a2f701d8091d3c6ba0
       body: |
